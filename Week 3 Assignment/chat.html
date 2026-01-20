@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat Interface</title>
+  <script src="script.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+    }
+
+    h2 {
+      text-align: center;
+    }
+
+    .chat-container {
+      width: 70%;
+      margin: auto;
+      background: white;
+      padding: 15px;
+      border: 1px solid #ccc;
+    }
+
+    .chat-history {
+      height: 250px;
+      border: 1px solid #ccc;
+      padding: 10px;
+      overflow-y: auto;
+      background: #f9f9f9;
+    }
+
+    .message {
+      max-width: 60%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 10px;
+      clear: both;
+    }
+
+    .user-message {
+      background: green;
+      color: white;
+      float: right;
+    }
+
+    form {
+      display: flex;
+      margin-top: 10px;
+    }
+
+    input {
+      flex: 1;
+      padding: 10px;
+      font-size: 16px;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: green;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>WEEK 3 ASSIGNMENT: Chat Interface</h2>
+
+  <div class="chat-container">
+    <div class="chat-history" id="chatHistory"></div>
+
+    <form id="chatForm">
+      <input type="text" id="messageInput" placeholder="Type a message..." />
+      <button type="submit">Send</button>
+    </form>
+</div>
+</body>
+</html>
